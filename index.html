@@ -3,102 +3,193 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mockup — Hair Salon</title>
+  <title>Vivian & Vincent Hair Studio Kraków</title>
+ 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
-    <div class="logo-area">
-      <div class="box logo-box">Logo</div>
-      <span>Salon Name</span>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo-area">
+        <img src="images/logo.png" alt="Vivian & Vincent logo" class="logo-img">
+        <span class="brand-name">Vivian & Vincent Hair Studio</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#price">Price</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#looks">Looks</a></li>
+          <li><a href="#book">Book</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-    <nav>
-      <a href="#price">Price</a>
-      <a href="#team">Team</a>
-      <a href="#looks">Looks</a>
-      <a href="#book">Book</a>
-      <a href="#contact">Contact</a>
-    </nav>
   </header>
 
   <main>
-    <section id="home">
-      <div class="row">
-        <div class="col">
-          <h1>Headline</h1>
-          <p>Short description</p>
-          <div class="box btn-box">Button</div>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Kraków・City Center</p>
+          <h1>Natural hair care &amp; timeless cuts</h1>
+          <p class="hero-lead">A calm, minimalist hair studio focused on effortless styling, healthy color, and individual approach.</p>
+          <a href="#book" class="btn-primary-custom">Book an appointment</a>
         </div>
-        <div class="col">
-          <div class="box big-box">Main photo</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="price">
-      <h2>Price</h2>
-      <div class="list-item"><span>Service 1</span><span>Price</span></div>
-      <div class="list-item"><span>Service 2</span><span>Price</span></div>
-      <div class="list-item"><span>Service 3</span><span>Price</span></div>
-      <div class="list-item"><span>Service 4</span><span>Price</span></div>
-    </section>
-
-    <section id="team">
-      <h2>Team</h2>
-      <div class="row">
-        <div class="col">
-          <div class="box photo-box">Photo</div>
-          <p>Name</p>
-          <p>Role</p>
-        </div>
-        <div class="col">
-          <div class="box photo-box">Photo</div>
-          <p>Name</p>
-          <p>Role</p>
-        </div>
-        <div class="col">
-          <div class="box photo-box">Photo</div>
-          <p>Name</p>
-          <p>Role</p>
+        <div class="hero-media">
+          <img src="images/hero.jpg" alt="Minimalist interior of Vivian and Vincent in Kraków">
         </div>
       </div>
     </section>
 
-    <section id="looks">
-      <h2>Looks</h2>
-      <div class="row">
-        <div class="col"><div class="box photo-box">Photo 1</div></div>
-        <div class="col"><div class="box photo-box">Photo 2</div></div>
-        <div class="col"><div class="box photo-box">Photo 3</div></div>
-      </div>
-    </section>
+    <!-- PRICE -->
+    <section id="price" class="section">
+      <div class="container">
+        <h2>Price List</h2>
+        <p class="section-intro">All treatments include consultation, organic wash, and blow-dry. Prices in PLN.</p>
 
-    <section id="book">
-      <h2>Book</h2>
-      <div class="box form-box">
-        Booking form (service, stylist, hours, button)
-      </div>
-    </section>
+        <div class="price-list">
+          <div class="price-item">
+            <div>
+              <h3>Women's Haircut &amp; Styling</h3>
+              <p>Precision cut tailored to your hair texture</p>
+            </div>
+            <span class="price-value">180 zł</span>
+          </div>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <div class="row">
-        <div class="col">
-          <p>Salon name</p>
-          <p>Address</p>
-          <p>Opening hours</p>
-          <p>Phone / Email</p>
+          <div class="price-item">
+            <div>
+              <h3>Men's Haircut</h3>
+              <p>Classic or modern scissor cut &amp; wash</p>
+            </div>
+            <span class="price-value">110 zł</span>
+          </div>
+
+          <div class="price-item">
+            <div>
+              <h3>Full Coloring / Gloss</h3>
+              <p>Ammonia-free natural pigments</p>
+            </div>
+            <span class="price-value">350 zł</span>
+          </div>
+
+          <div class="price-item">
+            <div>
+              <h3>Balayage / AirTouch</h3>
+              <p>Soft, sun-kissed dimensional lightening</p>
+            </div>
+            <span class="price-value">490 zł</span>
+          </div>
+
+          <div class="price-item">
+            <div>
+              <h3>Regenerating Hair Ritual</h3>
+              <p>Deep hydration mask &amp; relaxing scalp massage</p>
+            </div>
+            <span class="price-value">150 zł</span>
+          </div>
         </div>
-        <div class="col">
-          <div class="box map-box">Map</div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="section section-alt">
+      <div class="container">
+        <h2>Our Team</h2>
+        <p class="section-intro">Meet the stylists behind Vivian & Vincent Hair Studio.</p>
+
+        <div class="cards-grid">
+          <article class="team-card">
+            <img src="images/team-1.jpg" alt="Portrait of Vincent, Senior Stylist">
+            <h3>Vincent Santos</h3>
+            <p class="role">Founder &amp; Senior Stylist</p>
+            <p class="bio">Specializes in effortless bobs, natural waves, and soft framing.</p>
+          </article>
+
+          <article class="team-card">
+            <img src="images/team-2.jpg" alt="Portrait of Vivian, Master Stylist">
+            <h3>Vivian Santos</h3>
+            <p class="role">Master Stylist</p>
+            <p class="bio">Focused on precision cuts, texture work, and minimalist men's styling.</p>
+          </article>
+
+          <article class="team-card">
+            <img src="images/team-3.jpg" alt="Portrait of George, Color Specialist">
+            <h3>George Gray</h3>
+            <p class="role">Color &amp; Care Specialist</p>
+            <p class="bio">Passionate about healthy blondes, subtle balayage, and scalp rituals.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOOKS -->
+    <section id="looks" class="section">
+      <div class="container">
+        <h2>Looks</h2>
+        <p class="section-intro">Selected work from our Kraków studio.</p>
+
+        <div class="gallery-grid">
+          <figure class="look-item">
+            <img src="images/look-1.jpg" alt="Soft blonde waves styled at Vivian & Vincent">
+            <figcaption>Warm Honey Waves</figcaption>
+          </figure>
+          <figure class="look-item">
+            <img src="images/look-2.jpg" alt="Classic French bob haircut">
+            <figcaption>Textured French Bob</figcaption>
+          </figure>
+          <figure class="look-item">
+            <img src="images/look-3.jpg" alt="Natural glossy brunette hair">
+            <figcaption>Glossy Espresso Cut</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOK -->
+    <section id="book" class="section section-alt">
+      <div class="container booking-box">
+        <h2>Book Your Visit</h2>
+        <p class="section-intro">Choose your service, preferred stylist, and available time slot.</p>
+        <p class="placeholder-note">Interactive booking form coming in the next update.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <div class="contact-grid">
+          <div class="contact-details">
+            <h3>Vivian & Vincent Hair Studio</h3>
+            <p>ul. Krupnicza 30, 31-123 Kraków</p>
+            <p><strong>Opening Hours:</strong><br>Monday – Sunday: 9:00 – 21:00</p>
+            <p>
+              <a href="tel:+48123456789">+48 777 111 662</a><br>
+              <a href="mailto:contact@vivianandvincent.pl">contact@vivianandvincent.pl</a>
+            </p>
+          </div>
+          <div class="contact-map">
+            <iframe
+              title="Map showing Vivian & Vincent location in Kraków"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2561.223229693022!2d19.925314861195563!3d50.06338092043895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47165b0bd6412f69%3A0xc7d312e7041b1e13!2sKrupnicza%2030%2C%2031-123%20Krak%C3%B3w!5e0!3m2!1sen!2spl!4v1797085452819!5m2!1sen!2spl" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+              loading="lazy">
+            </iframe>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>Footer / Copyright</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Vivian & Vincent Hair Studio Kraków. All rights reserved.</p>
+      <p><a href="#home">Back to top</a></p>
+    </div>
   </footer>
 
 </body>

@@ -59,7 +59,7 @@ h2 + .section-intro {
   color: var(--text-muted);
   margin-top: 0;
   margin-bottom: 36px;
-  max-width: 560px;
+  max-width: 720px;
 }
 
 .site-header {
@@ -379,4 +379,112 @@ a[href^="tel:"] {
   border-radius: 0;
   background-color: var(--bg-main);
   border: 1px solid var(--border-color);
+}
+
+section[id] {
+  scroll-margin-top: 90px;
+}
+
+.nav-links .nav-link {
+  color: var(--text-main);
+  padding: 4px 0;
+}
+
+.nav-links .nav-link:hover,
+.nav-links .nav-link:focus {
+  color: var(--accent);
+}
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 16px;
+  background-color: var(--text-main);
+  color: var(--bg-main);
+  padding: 10px 16px;
+  text-decoration: none;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (max-width: 992px) {
+  h1 {
+    font-size: 2.6rem;
+  }
+
+  .cards-grid,
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .nav-links {
+    padding-top: 16px;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 56px 0;
+  }
+
+  .hero {
+    padding: 40px 0 56px;
+  }
+
+  h1 {
+    font-size: 2.1rem;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .logo-img {
+    height: 40px;
+  }
+
+  .brand-name {
+    font-size: 1.2rem;
+  }
+
+  .hero-grid,
+  .cards-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-media img {
+    height: 300px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .look-item img {
+    height: 220px;
+  }
+
+  .booking-form {
+    padding: 24px 16px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
 }

@@ -80,3 +80,14 @@ bookingForm.addEventListener("submit", function (event) {
   dateInput.value = today;
   updateAvailableTimes();
 });
+
+const navLinks = document.querySelectorAll("#mainNavbar .nav-link");
+const navCollapse = document.getElementById("mainNavbar");
+
+navLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    if (navCollapse.classList.contains("show")) {
+      bootstrap.Collapse.getOrCreateInstance(navCollapse).hide();
+    }
+  });
+});

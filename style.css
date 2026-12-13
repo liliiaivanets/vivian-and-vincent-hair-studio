@@ -85,7 +85,7 @@ h2 + .section-intro {
 }
 
 .logo-img {
-  height: 34px;
+  height: 56px;
   width: auto;
 }
 
@@ -238,6 +238,10 @@ h2 + .section-intro {
   color: var(--text-muted);
 }
 
+.img-top {
+  object-position: top;
+}
+
 .booking-box {
   text-align: center;
 }
@@ -291,4 +295,88 @@ a[href^="tel:"] {
 .site-footer a {
   color: var(--text-muted);
   text-decoration: none;
+}
+
+.nav-links a {
+  position: relative;
+  padding-bottom: 4px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 1px;
+  background-color: var(--text-main);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.btn-primary-custom {
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary-custom:hover {
+  background-color: var(--accent);
+  color: var(--bg-main);
+  transform: translateY(-2px);
+}
+
+.look-item {
+  overflow: hidden;
+}
+
+.look-item img {
+  transition: transform 0.5s ease;
+}
+
+.look-item:hover img {
+  transform: scale(1.04);
+}
+
+.booking-header {
+  text-align: center;
+}
+
+.booking-header .section-intro {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.booking-form {
+  max-width: 720px;
+  background-color: var(--bg-main);
+  padding: 36px;
+  border: 1px solid var(--border-color);
+}
+
+.booking-form .form-control,
+.booking-form .form-select {
+  border-radius: 0;
+  border-color: var(--border-color);
+  background-color: #fff;
+  padding: 10px 14px;
+}
+
+.booking-form .form-control:focus,
+.booking-form .form-select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.15rem rgba(140, 123, 107, 0.2);
+}
+
+.custom-modal {
+  border-radius: 0;
+  background-color: var(--bg-main);
+  border: 1px solid var(--border-color);
 }

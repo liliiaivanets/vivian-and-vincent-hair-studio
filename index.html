@@ -4,33 +4,44 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Vivian & Vincent Hair Studio Kraków</title>
- 
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="apple-touch-icon" href="images/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#home" class="logo-area">
-        <img src="images/logo.png" alt="Vivian & Vincent logo" class="logo-img">
-        <span class="brand-name">Vivian & Vincent Hair Studio</span>
-      </a>
-      <nav aria-label="Main navigation">
-        <ul class="nav-links">
-          <li><a href="#price">Price</a></li>
-          <li><a href="#team">Team</a></li>
-          <li><a href="#looks">Looks</a></li>
-          <li><a href="#book">Book</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container">
+        <a href="#home" class="navbar-brand logo-area m-0">
+          <img src="images/logo.png" alt="Vivian &amp; Vincent logo" class="logo-img">
+          <span class="brand-name">Vivian &amp; Vincent Hair Studio</span>
+        </a>
+
+        <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+          <ul class="navbar-nav nav-links">
+            <li class="nav-item"><a class="nav-link" href="#price">Price</a></li>
+            <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+            <li class="nav-item"><a class="nav-link" href="#looks">Looks</a></li>
+            <li class="nav-item"><a class="nav-link" href="#book">Book</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
   </header>
 
-  <main>
+  <main id="main-content">
     <!-- HERO -->
     <section id="home" class="hero">
       <div class="container hero-grid">
@@ -104,15 +115,15 @@
 
         <div class="cards-grid">
           <article class="team-card">
-            <img src="images/team-1.jpg" alt="Portrait of Vincent, Senior Stylist">
-            <h3>Vincent Santos</h3>
+            <img src="images/team-2.jpg" alt="Portrait of Vivian, Senior Stylist">
+            <h3>Vivian Santos</h3>
             <p class="role">Founder &amp; Senior Stylist</p>
             <p class="bio">Specializes in effortless bobs, natural waves, and soft framing.</p>
           </article>
 
           <article class="team-card">
-            <img src="images/team-2.jpg" alt="Portrait of Vivian, Master Stylist">
-            <h3>Vivian Santos</h3>
+            <img src="images/team-1.jpg" alt="Portrait of Vincent, Master Stylist">
+            <h3>Vincent Santos</h3>
             <p class="role">Master Stylist</p>
             <p class="bio">Focused on precision cuts, texture work, and minimalist men's styling.</p>
           </article>
@@ -135,16 +146,28 @@
 
         <div class="gallery-grid">
           <figure class="look-item">
-            <img src="images/look-1.jpg" alt="Soft blonde waves styled at Vivian & Vincent">
-            <figcaption>Warm Honey Waves</figcaption>
+            <img src="images/look-1.png" alt="Long layered brunette hair with warm caramel highlights and soft face framing">
+            <figcaption>Caramel Layered Blowout</figcaption>
           </figure>
           <figure class="look-item">
-            <img src="images/look-2.jpg" alt="Classic French bob haircut">
-            <figcaption>Textured French Bob</figcaption>
+            <img src="images/look-2.png" alt="Voluminous shoulder-length blonde curly bob haircut">
+            <figcaption>Voluminous Blonde Curls</figcaption>
           </figure>
           <figure class="look-item">
-            <img src="images/look-3.jpg" alt="Natural glossy brunette hair">
-            <figcaption>Glossy Espresso Cut</figcaption>
+            <img src="images/look-3.png" alt="Men's medium-length wavy brown hair styled in a middle-part curtain cut">
+            <figcaption>Textured Curtain Cut</figcaption>
+          </figure>
+          <figure class="look-item">
+            <img src="images/look-4.png" alt="Smooth creamy blonde medium-length hair with soft root volume">
+            <figcaption>Creamy Blonde Blowout</figcaption>
+          </figure>
+          <figure class="look-item">
+            <img src="images/look-5.png" alt="Men's dark brown textured swept-back haircut with classic scissor taper" class="img-top">
+            <figcaption>Classic Scissor Taper</figcaption>
+          </figure>
+          <figure class="look-item">
+            <img src="images/look-6.png" alt="Medium-length rich copper auburn hair with soft natural waves">
+            <figcaption>Rich Copper Waves</figcaption>
           </figure>
         </div>
       </div>
@@ -152,10 +175,62 @@
 
     <!-- BOOK -->
     <section id="book" class="section section-alt">
-      <div class="container booking-box">
-        <h2>Book Your Visit</h2>
-        <p class="section-intro">Choose your service, preferred stylist, and available time slot.</p>
-        <p class="placeholder-note">Interactive booking form coming in the next update.</p>
+      <div class="container">
+        <div class="booking-header">
+          <h2>Book Your Visit</h2>
+          <p class="section-intro">Choose your service, preferred stylist, and available time slot.</p>
+        </div>
+
+        <form id="bookingForm" class="booking-form mx-auto">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="serviceSelect" class="form-label">Service</label>
+              <select id="serviceSelect" class="form-select" required>
+                <option value="" selected disabled>Choose a service...</option>
+                <option value="Women's Haircut & Styling (180 zł)">Women's Haircut &amp; Styling — 180 zł</option>
+                <option value="Men's Haircut (110 zł)">Men's Haircut — 110 zł</option>
+                <option value="Full Coloring / Gloss (350 zł)">Full Coloring / Gloss — 350 zł</option>
+                <option value="Balayage / AirTouch (490 zł)">Balayage / AirTouch — 490 zł</option>
+                <option value="Regenerating Hair Ritual (150 zł)">Regenerating Hair Ritual — 150 zł</option>
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <label for="stylistSelect" class="form-label">Stylist</label>
+              <select id="stylistSelect" class="form-select" required>
+                <option value="any">Any available stylist</option>
+                <option value="Vivian Santos">Vivian Santos — Senior Stylist</option>
+                <option value="Vincent Santos">Vincent Santos — Master Stylist</option>
+                <option value="George Gray">George Gray — Color Specialist</option>
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <label for="dateInput" class="form-label">Preferred Date</label>
+              <input type="date" id="dateInput" class="form-control" required>
+            </div>
+
+            <div class="col-md-6">
+              <label for="timeSelect" class="form-label">Available Time</label>
+              <select id="timeSelect" class="form-select" required>
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <label for="clientName" class="form-label">Your Name</label>
+              <input type="text" id="clientName" class="form-control" placeholder="e.g. Anna Nowak" required>
+            </div>
+
+            <div class="col-md-6">
+              <label for="clientEmail" class="form-label">Email Address</label>
+              <input type="email" id="clientEmail" class="form-control" placeholder="anna@example.com" required>
+            </div>
+
+            <div class="col-12 mt-4 text-center">
+              <button type="submit" class="btn-primary-custom border-0">Confirm Booking</button>
+            </div>
+          </div>
+        </form>
       </div>
     </section>
 
@@ -167,9 +242,9 @@
           <div class="contact-details">
             <h3>Vivian & Vincent Hair Studio</h3>
             <p>ul. Krupnicza 30, 31-123 Kraków</p>
-            <p><strong>Opening Hours:</strong><br>Monday – Sunday: 9:00 – 21:00</p>
+            <p><strong>Opening Hours</strong><br>Monday – Sunday: 9:00 – 21:00</p>
             <p>
-              <a href="tel:+48123456789">+48 777 111 662</a><br>
+              <a href="tel:+48777111662">+48 777 111 662</a><br>
               <a href="mailto:contact@vivianandvincent.pl">contact@vivianandvincent.pl</a>
             </p>
           </div>
@@ -192,5 +267,23 @@
     </div>
   </footer>
 
+  <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content custom-modal">
+        <div class="modal-header border-0">
+          <h3 class="modal-title fs-4" id="bookingModalLabel">Booking Confirmed</h3>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="bookingSummary">
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn-primary-custom border-0" data-bs-dismiss="modal">Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

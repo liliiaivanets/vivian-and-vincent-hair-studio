@@ -1,6 +1,6 @@
-# Vivian & Vincent Hair Studio - University Web Technologies Project
+# Vivian & Vincent Hair Studio
 
-A clean, minimalist one-page website created for hair studio in Kraków.
+A clean, minimalist one-page website created for hair studio in Kraków (university web technologies project).
 
 🔗 **Live Demo (GitHub Pages):** https://liliiaivanets.github.io/vivian-and-vincent-hair-studio
 
